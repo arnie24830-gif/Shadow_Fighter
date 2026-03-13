@@ -1,0 +1,61 @@
+#----------------------------- Global Properties ----------------------------#
+
+/outputDir:bin/$(Platform)
+/intermediateDir:obj/$(Platform)
+/platform:DesktopGL
+/config:
+/profile:Reach
+/compress:False
+
+#---------------------------------- Content ---------------------------------#
+
+#begin UI/MenuFont.spritefont
+/importer:FontDescriptionImporter
+/processor:FontDescriptionProcessor
+/build:UI/MenuFont.spritefont
+
+#begin UI/MenuFontLarge.spritefont
+/importer:FontDescriptionImporter
+/processor:FontDescriptionProcessor
+/build:UI/MenuFontLarge.spritefont
+
+#begin Audio/horror_one.mp3
+/importer:Mp3Importer
+/processor:SongProcessor
+/build:Audio/horror_one.mp3
+
+#begin Audio/horror_two.wav
+/importer:WavImporter
+/processor:SongProcessor
+/build:Audio/horror_two.wav
+
+#begin Audio/hit_one.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:Audio/hit_one.wav
+
+#begin Audio/hit_two.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:Audio/hit_two.wav
+
+#begin Audio/lock_open.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:Audio/lock_open.wav
+
+#begin Audio/door_open.wav
+/importer:WavImporter
+/processor:SoundEffectProcessor
+/build:Audio/door_open.wav
+
+#begin Audio/horror_three.wav
+/importer:WavImporter
+/processor:SongProcessor
+/build:Audio/horror_three.wav
+
+#begin Audio/horror_four.wav
+/importer:WavImporter
+/processor:SongProcessor
+/build:Audio/horror_four.wav
+

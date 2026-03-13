@@ -1,0 +1,47 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.1.303" />
+    <PackageReference Include="MonoGame.Content.Builder.Task" Version="3.8.1.303" />
+    <PackageReference Include="BepuPhysics" Version="2.4.0" />
+    <PackageReference Include="BepuUtilities" Version="2.4.0" />
+  </ItemGroup>
+
+  <!-- MonoGame's CollectContentReferences auto-discovers *.mgcb files and feeds
+       them into RunContentBuilder, which invokes MGCB via MSBuild and crashes
+       with exit -1073740791 on this machine.  Override with an empty target so
+       the auto-discovery is suppressed.  We run MGCB ourselves below. -->
+  <Target Name="CollectContentReferences" />
+
+  <!-- 1. Build content with MGCB before anything else.
+       Pass /p:BuildContent=false to skip this target (e.g. code-only rebuilds). -->
+  <Target Name="PreBuildContent" BeforeTargets="BeforeBuild"
+          Condition="'$(BuildContent)' != 'false'">
+    <Exec Command="dotnet mgcb /@:Content.mgcb"
+          WorkingDirectory="$(MSBuildThisFileDirectory)Content" />
+  </Target>
+
+  <!-- 2. Copy built .xnb files to the output directory so the game can load them. -->
+  <Target Name="CopyBuiltContent" AfterTargets="PreBuildContent"
+          Condition="'$(BuildContent)' != 'false'">
+    <ItemGroup>
+      <_BuiltXnb Include="$(MSBuildThisFileDirectory)Content\bin\DesktopGL\Content\**\*.*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(_BuiltXnb)"
+          DestinationFolder="$(OutputPath)Content\%(RecursiveDir)"
+          SkipUnchangedFiles="true" />
+  </Target>
+
+  <ItemGroup>
+    <None Update="Data\rooms.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>

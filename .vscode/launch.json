@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch ShadowFighter.HorrorGame",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-game",
+      "program": "${workspaceFolder}/ShadowFighter.HorrorGame/bin/Debug/net8.0/ShadowFighter.HorrorGame.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/ShadowFighter.HorrorGame",
+      "console": "internalConsole",
+      "stopAtEntry": false
+    }
+  ]
+}

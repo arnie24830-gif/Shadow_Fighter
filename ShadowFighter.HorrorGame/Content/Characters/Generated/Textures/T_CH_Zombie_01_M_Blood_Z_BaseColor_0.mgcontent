@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/Characters/Generated/Textures/T_CH_Zombie_01_M_Blood_Z_BaseColor.png</SourceFile>
+  <SourceTime>2026-03-11T16:02:24.2064272+05:30</SourceTime>
+  <DestFile>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/Characters/Generated/Textures/T_CH_Zombie_01_M_Blood_Z_BaseColor_0.xnb</DestFile>
+  <DestTime>2026-03-12T12:18:06.1434502+05:30</DestTime>
+  <Importer>TextureImporter</Importer>
+  <ImporterTime>2022-07-26T17:14:56+05:30</ImporterTime>
+  <Processor>TextureProcessor</Processor>
+  <ProcessorTime>2022-07-26T17:14:56+05:30</ProcessorTime>
+  <Parameters>
+    <Key>ColorKeyColor</Key>
+    <Value>0,0,0,0</Value>
+  </Parameters>
+  <Parameters>
+    <Key>ColorKeyEnabled</Key>
+    <Value>True</Value>
+  </Parameters>
+  <Parameters>
+    <Key>GenerateMipmaps</Key>
+    <Value>True</Value>
+  </Parameters>
+  <Parameters>
+    <Key>PremultiplyAlpha</Key>
+    <Value>True</Value>
+  </Parameters>
+  <Parameters>
+    <Key>ResizeToPowerOfTwo</Key>
+    <Value>False</Value>
+  </Parameters>
+  <Parameters>
+    <Key>TextureFormat</Key>
+    <Value>Compressed</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

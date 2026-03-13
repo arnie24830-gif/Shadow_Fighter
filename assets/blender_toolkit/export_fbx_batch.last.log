@@ -1,0 +1,9 @@
+[Shadow Fighter] Repo root: F:\VSCodeProjects\Shadow_Fighter
+[Shadow Fighter] Using strict generated zombie objects from sf_export tags + generated collection.
+[Shadow Fighter] Candidate objects: 2 | Root exports: 1
+[Shadow Fighter] Candidate names: CH_Zombie_01, SK_Zombie_01
+[Shadow Fighter] Root export names: SK_Zombie_01
+[Shadow Fighter] Root detail: name=SK_Zombie_01 type=ARMATURE sf_export=True sf_asset_type=character collections=[SF_Characters_Generated]
+[Shadow Fighter] Exporting SK_Zombie_01 -> F:\VSCodeProjects\Shadow_Fighter\ShadowFighter.HorrorGame\Content\Characters\Generated\SK_Zombie_01.fbx
+[Shadow Fighter] Wrote SK_Zombie_01.fbx (640540 bytes)
+[Shadow Fighter] Exported 1 FBX files.

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/UI/MenuFont.spritefont</SourceFile>
+  <SourceTime>2026-03-11T16:34:07.2645354+05:30</SourceTime>
+  <DestFile>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/bin/DesktopGL/UI/MenuFont.xnb</DestFile>
+  <DestTime>2026-03-12T12:14:23.4648136+05:30</DestTime>
+  <Importer>FontDescriptionImporter</Importer>
+  <ImporterTime>2022-07-26T17:14:56+05:30</ImporterTime>
+  <Processor>FontDescriptionProcessor</Processor>
+  <ProcessorTime>2022-07-26T17:14:56+05:30</ProcessorTime>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

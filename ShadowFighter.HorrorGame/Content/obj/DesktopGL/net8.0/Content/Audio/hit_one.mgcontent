@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/Audio/hit_one.wav</SourceFile>
+  <SourceTime>2026-03-12T18:36:48.3062368+05:30</SourceTime>
+  <DestFile>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/bin/DesktopGL/Content/Audio/hit_one.xnb</DestFile>
+  <DestTime>2026-03-12T19:27:49.0531487+05:30</DestTime>
+  <Importer>WavImporter</Importer>
+  <ImporterTime>2022-07-26T17:14:56+05:30</ImporterTime>
+  <Processor>SoundEffectProcessor</Processor>
+  <ProcessorTime>2022-07-26T17:14:56+05:30</ProcessorTime>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

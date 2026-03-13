@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "restore": {
+    "F:\\VSCodeProjects\\Shadow_Fighter\\ShadowFighter.HorrorGame\\ShadowFighter.HorrorGame.csproj": {}
+  },
+  "projects": {
+    "F:\\VSCodeProjects\\Shadow_Fighter\\ShadowFighter.HorrorGame\\ShadowFighter.HorrorGame.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\VSCodeProjects\\Shadow_Fighter\\ShadowFighter.HorrorGame\\ShadowFighter.HorrorGame.csproj",
+        "projectName": "ShadowFighter.HorrorGame",
+        "projectPath": "F:\\VSCodeProjects\\Shadow_Fighter\\ShadowFighter.HorrorGame\\ShadowFighter.HorrorGame.csproj",
+        "packagesPath": "C:\\Users\\Sujit\\.nuget\\packages\\",
+        "outputPath": "F:\\VSCodeProjects\\Shadow_Fighter\\ShadowFighter.HorrorGame\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Sujit\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "BepuPhysics": {
+              "target": "Package",
+              "version": "[2.4.0, )"
+            },
+            "BepuUtilities": {
+              "target": "Package",
+              "version": "[2.4.0, )"
+            },
+            "MonoGame.Content.Builder.Task": {
+              "target": "Package",
+              "version": "[3.8.1.303, )"
+            },
+            "MonoGame.Framework.DesktopGL": {
+              "target": "Package",
+              "version": "[3.8.1.303, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.25, 8.0.25]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[8.0.25, 8.0.25]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.25, 8.0.25]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.25, 8.0.25]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.104/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

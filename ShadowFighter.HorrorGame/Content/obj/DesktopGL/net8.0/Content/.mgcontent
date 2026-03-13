@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/UI/MenuFont.spritefont</File>
+    <File>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/UI/MenuFontLarge.spritefont</File>
+    <File>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/Audio/horror_one.mp3</File>
+    <File>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/Audio/horror_two.wav</File>
+    <File>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/Audio/hit_one.wav</File>
+    <File>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/Audio/hit_two.wav</File>
+    <File>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/Audio/lock_open.wav</File>
+    <File>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/Audio/door_open.wav</File>
+    <File>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/Audio/horror_three.wav</File>
+    <File>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/Audio/horror_four.wav</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

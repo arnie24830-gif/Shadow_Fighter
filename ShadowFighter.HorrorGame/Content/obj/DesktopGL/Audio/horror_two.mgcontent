@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/Audio/horror_two.wav</SourceFile>
+  <SourceTime>2026-03-12T18:31:23.1787517+05:30</SourceTime>
+  <DestFile>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/bin/DesktopGL/Audio/horror_two.xnb</DestFile>
+  <DestTime>2026-03-12T19:27:46.2531777+05:30</DestTime>
+  <Importer>WavImporter</Importer>
+  <ImporterTime>2022-07-26T17:14:56+05:30</ImporterTime>
+  <Processor>SongProcessor</Processor>
+  <ProcessorTime>2022-07-26T17:14:56+05:30</ProcessorTime>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput>
+    <string>F:/VSCodeProjects/Shadow_Fighter/ShadowFighter.HorrorGame/Content/bin/DesktopGL/Audio/horror_two.ogg</string>
+  </BuildOutput>
+</PipelineBuildEvent>

@@ -1,0 +1,7 @@
+{
+    "reportMissingModuleSource": "none",
+    "reportMissingImports": "none",
+    "ignore": [],
+    "pythonPlatform": "All",
+    "typeCheckingMode": "off"
+}
